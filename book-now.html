@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Now | Community Wellbeing Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://mcp.figma.com/mcp/html-to-design/capture.js" async></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">Community Wellbeing Hub</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav" id="site-nav">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="events.html">Events</a>
+        <a href="news.html">News</a>
+        <a href="contact.html">Contact</a>
+        <a class="nav-button active-button" href="book-now.html">Book Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Book Now</p>
+        <h1>Reserve a time that works for you.</h1>
+        <p class="page-intro">
+          Book counseling, family support sessions, classes, or event spaces
+          using our simple appointment request form.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split-layout">
+        <div class="card form-card">
+          <h2>Appointment Request</h2>
+          <p class="form-intro">This wizard-style form breaks booking into clear steps.</p>
+          <div class="step-indicator" aria-label="Booking progress">
+            <span class="step-dot active">1</span>
+            <span class="step-dot">2</span>
+            <span class="step-dot">3</span>
+          </div>
+          <form
+            id="booking-form"
+            class="contact-form multi-step-form"
+            data-multi-step
+            data-form-type="booking"
+          >
+            <section class="form-step" data-step>
+              <h3>Your Details</h3>
+              <label for="full-name">Full Name</label>
+              <input id="full-name" name="user_name" type="text" placeholder="Your name" required>
+
+              <label for="booking-email">Email Address</label>
+              <input id="booking-email" name="user_email" type="email" placeholder="you@example.com" required>
+
+              <label for="booking-phone">Phone Number</label>
+              <input id="booking-phone" name="phone" type="tel" placeholder="Optional contact number">
+            </section>
+
+            <section class="form-step" data-step hidden>
+              <h3>Choose a Service</h3>
+              <label for="booking-service">Select Service</label>
+              <select id="booking-service" name="service" required>
+                <option value="">Choose one</option>
+                <option>Mental Health Counseling</option>
+                <option>Yoga and Meditation</option>
+                <option>Family Support Guidance</option>
+                <option>Community Health Check</option>
+              </select>
+
+              <label for="booking-date">Preferred Date</label>
+              <input id="booking-date" name="booking_date" type="date" required>
+
+              <label for="booking-time">Preferred Time</label>
+              <input id="booking-time" name="booking_time" type="time" required>
+            </section>
+
+            <section class="form-step" data-step hidden>
+              <h3>Final Notes</h3>
+              <label for="booking-notes">Additional Notes</label>
+              <textarea id="booking-notes" name="notes" rows="5" placeholder="Share anything that will help us prepare for your visit"></textarea>
+              <div class="confirmation-box">
+                <p><strong>Before submitting:</strong> please check your contact details and preferred appointment time.</p>
+              </div>
+            </section>
+
+            <div class="form-actions">
+              <button class="button outline-button" type="button" data-prev hidden>Back</button>
+              <button class="button button-primary" type="button" data-next>Next</button>
+              <button class="button button-primary" type="submit" data-submit hidden>Submit Booking</button>
+            </div>
+            <p class="form-message" aria-live="polite"></p>
+          </form>
+        </div>
+        <div class="info-column">
+          <div class="card info-card">
+            <h3>Before You Book</h3>
+            <p>Choose the service that best fits your needs and select a preferred date and time.</p>
+          </div>
+          <div class="card info-card">
+            <h3>Confirmation</h3>
+            <p>Our team will review your request and confirm availability by email or phone.</p>
+          </div>
+          <div class="card info-card">
+            <h3>Need urgent support?</h3>
+            <p>If you need immediate assistance, please contact reception directly so we can guide you quickly.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Wellbeing Hub</h3>
+        <p>Supporting community health, resilience, and connection since 2020.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <a href="services.html">Services</a>
+        <a href="events.html">Events</a>
+        <a href="book-now.html">Book Now</a>
+      </div>
+      <div>
+        <h3>Support</h3>
+        <a href="contact.html">Contact Us</a>
+        <a href="news.html">Latest News</a>
+        <a href="index.html">Home</a>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>123 Wellness Way</p>
+        <p>hello@wellbeinghub.org</p>
+        <p>(123) 456-7890</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Community Wellbeing Hub. All rights reserved.</p>
+    </div>
+  </footer>
+  <script
+    type="text/javascript"
+    src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"
+  ></script>
+  <script src="app.js"></script>
+</body>
+</html>
